@@ -255,3 +255,32 @@ Todas as animações são normalizadas para aproximadamente 12 segundos.
 |
 └─ main.py                     # Função principal
  ```
+
+## Animações dos Métodos
+
+### Bubble Sort
+![bubble](data/bubble_sort.gif)
+
+### Selection Sort
+![selection](data/selection_sort.gif)
+
+### Insertion Sort
+![insertion](data/insertion_sort.gif)
+
+### Shell Sort
+![shell](data/shell_sort.gif)
+
+### Comb Sort
+![comb](data/comb_sort.gif)
+
+### Quick Sort
+![quick](data/quick_sort.gif)
+
+### Heap Sort
+![heap](data/heap_sort.gif)
+
+### Counting Sort
+![counting](data/counting_sort.gif)
+
+### Bucket Sort
+![bucket](data/bucket_sort.gif)

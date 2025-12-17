@@ -49,8 +49,8 @@ def animate_sort(
 
     # Figura wide
     fig, ax = plt.subplots(figsize=(12, 4))
-    fig.patch.set_facecolor("#F5F5F5")
-    ax.set_facecolor("#F5F5F5")
+    fig.patch.set_facecolor("#FFFFFF")
+    ax.set_facecolor("#FFFFFF")
 
     ax.set_title(title, fontsize=14, pad=10)
 
