@@ -1,0 +1,9 @@
+[project]
+name = "graph-sort"
+version = "0.1.0"
+description = "Análise comparativa de algoritmos de ordenação"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.8",
+]
